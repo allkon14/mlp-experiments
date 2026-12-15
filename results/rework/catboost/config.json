@@ -1,0 +1,10 @@
+{
+  "iterations": 2000,
+  "depth": 6,
+  "learning_rate": 0.05,
+  "loss_function": "Logloss",
+  "eval_metric": "AUC",
+  "random_seed": 42,
+  "task_type": "GPU",
+  "allow_writing_files": false
+}

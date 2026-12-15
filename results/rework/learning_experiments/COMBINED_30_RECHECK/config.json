@@ -1,0 +1,35 @@
+{
+  "config": {
+    "hidden_dims": [
+      128,
+      64,
+      32
+    ],
+    "activation": "ReLU",
+    "normalization": "layer",
+    "dropout": 0.1,
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0,
+    "scheduler": null,
+    "warmup_epochs": 3,
+    "eta_min": 1e-05,
+    "epochs": 30,
+    "batch_size": 1024,
+    "eval_batch_size": 4096,
+    "label_smoothing": 0.0,
+    "early_stopping": true,
+    "patience": 5,
+    "min_delta": 1e-05,
+    "scaler": "standard",
+    "ratings_onehot": true,
+    "log_delays": false,
+    "zero_flags": false,
+    "aggregates": false,
+    "frequency": false,
+    "interactions": false,
+    "extra_data": false
+  },
+  "seed": 42,
+  "cv_seed": 42
+}
